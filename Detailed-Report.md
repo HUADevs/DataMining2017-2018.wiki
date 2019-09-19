@@ -53,12 +53,12 @@
       - [Extreme Gradient Boosting Classifier](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Extreme-Gradient-Boosting-Classifier)
          - [Experiments](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Experiments-8)
          - [Comments](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Comments-8)
-   - [Choosing the Best Classifier]()
-      - [Extreme Gradient Boosting Classifier]()
-      - [Gradient Boosting Classifier]()
-- [Bankruptcy Forecasting and Dimensionality Reduction]()
-   - [Forecast]()
-   - [Dimensionality Reduction]()
+   - [Choosing the Best Classifier](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Choosing-the-Best-Classifier)
+      - [Extreme Gradient Boosting Classifier](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Extreme-Gradient-Boosting-Classifier-1)
+      - [Gradient Boosting Classifier](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Gradient-Boosting-Classifier-1)
+- [Bankruptcy Forecasting and Dimensionality Reduction](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Bankruptcy-Forecasting-and-Dimensionality-Reduction)
+   - [Forecast](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Forecast)
+   - [Dimensionality Reduction](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Dimensionality-Reduction-1)
 
 
 ## Content Deliverable
