@@ -12,7 +12,7 @@
 
 
 **Index**
-- [Content Deliverable](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Content-Deliverable)
+- [Deliverable Content](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Deliverable-Content)
 - [First Steps](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#First-Steps)
 - [Preprocessing](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Preprocessing)
    - [Data Cleaning](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Data-Cleaning)
@@ -61,7 +61,7 @@
    - [Dimensionality Reduction](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Dimensionality-Reduction-1)
 
 
-## Content Deliverable
+## Deliverable Content
 
  In addition to this text the deliverables contain:
 
