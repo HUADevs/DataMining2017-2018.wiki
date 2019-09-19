@@ -12,14 +12,14 @@
 
 
 **Index**
-- [Content Deliverable](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Content Deliverable)
-- [First Steps]()
-- [Preprocessing]()
-   - [Data Cleaning]()
-      - [Missing Values]()
-      - [Outliers]()
-   - [Data Transformation]()
-      - [Normalisation]()
+- [Content Deliverable](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Content-Deliverable)
+- [First Steps](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#First-Steps)
+- [Preprocessing](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Preprocessing)
+   - [Data Cleaning](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Data-Cleaning)
+      - [Missing Values](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Missing-Values)
+      - [Outliers](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Outliers)
+   - [Data Transformation](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Data-Transformation)
+      - [Normalisation](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Normalisation)
    - [Data Reduction]()
       - [Dimensionality Reduction]()
    - [Discretisation]()
