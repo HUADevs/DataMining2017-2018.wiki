@@ -1,4 +1,4 @@
-# Data Mining Work 2017-2018
+# Data Mining Detailed Report
 
 ### George Alexandridis - 21404
 
