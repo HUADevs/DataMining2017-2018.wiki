@@ -12,7 +12,7 @@
 
 
 **Index**
-- [Deliverable Content](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Deliverable-Content)
+- [Deliverable Content](https://github.com/HUADevs/DataMining2017-2018/wiki/Home/#Deliverable-Content)
 - [First Steps](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#First-Steps)
 - [Preprocessing](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Preprocessing)
    - [Data Cleaning](https://github.com/HUADevs/DataMining2017-2018/wiki/Detailed-Report/#Data-Cleaning)
