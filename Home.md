@@ -291,7 +291,7 @@ After testing the unknown data, it was observed that the originally selected EXG
 
 With the above new values, ​​the f1 score dropped in regards to 0.75 where it was the best it had found. Of course, in the unknown data, in theory, it goes much better because of the generalisation of the model mainly to scale_pos_weight where the attempt to create a balanced dataset through weights has been proven wrong. In addition, plots were used to analyse the error rate & roc AUC score, between the train & test data in order to find the best estimators or to use early_stopping_rounds as it did. After the following two plots, early_stopping_rounds got 142 as the best for EXGB.
 
- ![XGBoost Classification Error](https://drive.google.com/uc?id=1RkBpu6CjFRQp4bZH5Cb4xmKXnve2PqSq) ![XGBoostAUC](https://drive.google.com/uc?id=1LYognUlMfC-KAuzXWY_oIrZ5sfEXH7jD)
+ ![XGBoost Classification Error](https://drive.google.com/uc?id=1V3HilSgwdtLrkL_TRD-KTil1nIG5cQZO) ![XGBoostAUC](https://drive.google.com/uc?id=1Ct8U2wQnII0SJ7MwhvhbV_9t7pA7oook)
 
 Changing the parameters also seems that the Gradient Boosting algorithm also performed much better than the EXGB in the unknown data (in training, both algorithms had similar f1-scores with no significant differences). We verified that GB is better, through predictive probability, and found that GB finds bankruptcies more secure than EXGB.
 
